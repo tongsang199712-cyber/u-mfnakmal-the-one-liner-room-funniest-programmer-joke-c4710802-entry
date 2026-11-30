@@ -1,0 +1,1 @@
+{"author":"tongsang199712-cyber","description":"A one-line programmer joke for make.fun's One-Liner Room: the bug was fixed by deleting the feature, the tests pass, and the users have questions.","license":"MIT","main":"main.ts","name":"funniest-programmer-joke","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
